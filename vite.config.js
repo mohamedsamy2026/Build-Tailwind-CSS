@@ -5,7 +5,7 @@ export default defineConfig({
   plugins: [
     tailwindcss(),
   ],
-  base: '/docs',
+  base: '/Build-Tailwind-CSS/',
   build: {
     outDir: 'docs',
   },
